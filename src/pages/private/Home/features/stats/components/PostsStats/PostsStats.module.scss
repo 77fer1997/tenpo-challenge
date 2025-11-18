@@ -1,0 +1,17 @@
+.posts-stats {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.posts-stats__text {
+  margin: 0;
+  color: #666;
+  font-size: 1rem;
+}
+
+.posts-stats__count {
+  color: #667eea;
+}

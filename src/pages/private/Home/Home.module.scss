@@ -1,0 +1,16 @@
+.home {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.home__content {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .home__content {
+    padding: 1rem;
+  }
+}
